@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Ask My Girlfriend</title>
+  <style>
+    body {
+      text-align: center;
+      font-family: Arial, sans-serif;
+      padding: 50px;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      min-height: 100vh;
+      color: white;
+    }
+    
+    h1 {
+      font-size: 3em;
+      margin-bottom: 30px;
+    }
+    
+    button {
+      font-size: 1.5em;
+      padding: 20px 40px;
+      background-color: #ff69b4;
+      color: white;
+      border: none;
+      border-radius: 50px;
+      cursor: pointer;
+      transition: transform 0.2s;
+    }
+    
+    button:hover {
+      transform: scale(1.1);
+    }
+    
+    #response {
+      margin-top: 40px;
+      font-size: 2em;
+      font-weight: bold;
+      min-height: 50px;
+    }
+  </style>
+</head>
+<body>
+  <h1>💕 Will You Be My Girlfriend? 💕</h1>
+  <button onclick="askQuestion()">Click Me!</button>
+  <div id="response"></div>
+  
+  <script>
+    function askQuestion() {
+      const responses = [
+        '🎉 YES! I\'ll be your girlfriend!',
+        '💖 Of course, silly!',
+        '😊 Always and forever!',
+        '💕 Let me think... YES!',
+        '🥰 Ghasia Taka Taka!'
+      ];
+      
+      const randomIndex = Math.floor(Math.random() * responses.length);
+      document.getElementById('response').textContent = responses[randomIndex];
+    }
+  </script>
+</body>
+</html>
